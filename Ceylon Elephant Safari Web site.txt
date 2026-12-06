@@ -1,6 +1,6 @@
 // Ceylon Elephant Safari - interactions
 document.addEventListener("DOMContentLoaded", () => {
-  const WHATSAPP_NUMBER = "94770000000"; // your number, country code, no +
+  const WHATSAPP_NUMBER = "94723050906"; // your number, country code, no +
 
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
@@ -84,8 +84,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const message = [
       "Hello Ceylon Elephant Safari, I would like to book a safari.",
       "",
-      "Name: " + get("name"),
-      "Email: " + get("email"),
+      "Name: " + get("Ceylon Elephant Safari"),
+      "Email: " + get("ceylonelephantsafariudawalawa@gmail.com"),
       "Date: " + get("date"),
       "Time: " + get("time"),
       "Guests: " + get("guests"),
