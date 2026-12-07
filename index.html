@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ceylon Elephant Safari | Udawalawe Jeep Safari</title>
+  <meta name="description" content="Guided jeep safaris in Udawalawe National Park, Sri Lanka. See wild elephants up close.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="#" class="logo">
+      <img src="images/logo.png" alt="Ceylon Elephant Safari logo" class="logo-img">
+      <div class="logo-text">
+        <span class="logo-title">Ceylon<br>Elephant Safari</span>
+        <span class="logo-sub">Udawalawe • Sri Lanka</span>
+      </div>
+    </a>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+    <nav class="nav">
+      <a href="#" class="active">Home</a>
+      <a href="#about">About Us</a>
+      <div class="dropdown">
+        <a href="#tours">Safari Tours ▾</a>
+        <div class="dropdown-menu">
+          <a href="#tours">Morning Safari</a>
+          <a href="#tours">Evening Safari</a>
+        </div>
+      </div>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+      <a href="https://wa.me/94723050906" class="btn-book">Book Now</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <p class="hero-kicker">UDAWALAWE NATIONAL PARK · SRI LANKA</p>
+    <h1>Meet the Wild Elephants of Sri Lanka</h1>
+    <p class="hero-sub">Guided jeep safaris through one of the best places on earth to see wild elephants up close.</p>
+    <a href="#tours" class="btn-primary">View Safari Tours</a>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p class="section-intro">Udawalawe National Park is home to one of the largest wild elephant populations in Sri Lanka. Our experienced local guides take you deep into the park in comfortable jeeps.</p>
+  </section>
+
+  <section id="tours" class="section section-alt">
+    <h2>Safari Tours</h2>
+    <div class="tours-grid">
+      <div class="tour-card">
+        <h3>Morning Safari</h3>
+        <p>Early start, cool air, and the best chance to see herds at the waterholes.</p>
+      </div>
+      <div class="tour-card">
+        <h3>Evening Safari</h3>
+        <p>Golden light and elephants returning to the water as the day cools down.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="section">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <figure class="gallery-item">
+        <img src="images/elephant-herd.jpg" alt="Elephant herd in Udawalawe">
+        <figcaption>Elephant herd</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/jeep-safari.jpg" alt="Jeep safari in Udawalawe">
+        <figcaption>Jeep safari</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img src="images/sunset.jpg" alt="Sunset over the park">
+        <figcaption>Sunset</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="contact" class="section section-alt">
+    <h2>Book Your Safari</h2>
+    <form id="booking-form" class="booking-form">
+      <input type="text" id="name" name="name" placeholder="Your name" required>
+      <input type="date" id="date" name="date" required>
+      <select id="tour" name="tour">
+        <option value="Morning Safari">Morning Safari</option>
+        <option value="Evening Safari">Evening Safari</option>
+      </select>
+      <input type="number" id="guests" name="guests" min="1" value="2" required>
+      <button type="submit" class="btn-primary">Book on WhatsApp</button>
+    </form>
+    <p class="contact-line">WhatsApp: <a href="https://wa.me/94723050906">+94 72 305 0906</a></p>
+  </section>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Ceylon Elephant Safari</p>
+  </footer>
+
+  <a href="https://wa.me/94723050906" class="whatsapp-float" aria-label="WhatsApp">💬</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
