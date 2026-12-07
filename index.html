@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ceylon Elephant Safari - Jeep safaris in Udawalawe National Park, Sri Lanka. Book your elephant safari today.">
+  <title>Ceylon Elephant Safari | Udawalawe National Park</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">🐘 Ceylon Elephant Safari</a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#safaris">Safaris</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">Udawalawe National Park · Sri Lanka</p>
+      <h1>Meet the Wild Elephants of Sri Lanka</h1>
+      <p class="hero-sub">Guided jeep safaris through one of the best places on earth to see wild elephants up close.</p>
+      <div class="hero-buttons">
+        <a href="#safaris" class="btn btn-primary">View Safaris</a>
+        <a href="#contact" class="btn btn-outline">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Us</h2>
+      <p class="section-lead">
+        We are a local safari team based near Udawalawe National Park. With years of experience
+        tracking elephants, we promise safe, respectful and unforgettable wildlife experiences.
+      </p>
+      <div class="features">
+        <div class="feature-card">
+          <div class="feature-icon">🚙</div>
+          <h3>Open Jeep Safaris</h3>
+          <p>Comfortable, open-top jeeps built for the best views of the park.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🧭</div>
+          <h3>Expert Guides</h3>
+          <p>Licensed, knowledgeable guides who know where the elephants roam.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌿</div>
+          <h3>Responsible Tourism</h3>
+          <p>We keep a respectful distance and support conservation of wildlife.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Safaris -->
+  <section id="safaris" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Our Safaris</h2>
+      <div class="packages">
+        <div class="package-card">
+          <h3>Morning Safari</h3>
+          <p class="duration">About 3 hours · 6:00 AM – 9:00 AM</p>
+          <ul>
+            <li>Open jeep with experienced driver-guide</li>
+            <li>Best time to see elephants at the waterholes</li>
+            <li>Bottled water included</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Book This Safari</a>
+        </div>
+        <div class="package-card featured">
+          <span class="badge">Most Popular</span>
+          <h3>Full Day Safari</h3>
+          <p class="duration">About 6 hours · Morning and afternoon</p>
+          <ul>
+            <li>Two game drives in the park</li>
+            <li>Packed lunch and refreshments</li>
+            <li>Photo stops at scenic spots</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Book This Safari</a>
+        </div>
+        <div class="package-card">
+          <h3>Evening Safari</h3>
+          <p class="duration">About 3 hours · 3:30 PM – 6:30 PM</p>
+          <ul>
+            <li>Golden-hour views over the reservoir</li>
+            <li>Great for photography</li>
+            <li>Bottled water included</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Book This Safari</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <h2 class="section-title">Gallery</h2>
+      <div class="gallery">
+        <div class="gallery-item">🐘<span>Elephant herd at the waterhole</span></div>
+        <div class="gallery-item">🌅<span>Sunrise over Udawalawe</span></div>
+        <div class="gallery-item">🦚<span>Birdlife of the park</span></div>
+        <div class="gallery-item">🚙<span>Our safari jeeps</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Booking -->
+  <section id="contact" class="section section-alt">
+    <div class="container contact-wrap">
+      <div class="contact-info">
+        <h2 class="section-title left">Contact & Booking</h2>
+        <p>Send us your details and we will confirm your safari on WhatsApp.</p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/94723050906" target="_blank" rel="noopener">+94 72 305 0906</a></p>
+        <p><strong>Phone:</strong> <a href="tel:+94723050906">+94 72 305 0906</a></p>
+        <p><strong>Email:</strong> <a href="mailto:ceylonelephantsafariudawalawa@gmail.com">ceylonelephantsafariudawalawa@gmail.com</a></p>
+        <p><strong>Location:</strong> Udawalawe, Sri Lanka</p>
+      </div>
+
+      <form id="bookingForm" class="booking-form" novalidate>
+        <label>Full Name
+          <input type="text" id="name" name="name" required placeholder="Your name">
+        </label>
+        <label>Phone / WhatsApp
+          <input type="tel" id="phone" name="phone" required placeholder="+94 ...">
+        </label>
+        <label>Preferred Safari
+          <select id="safari" name="safari">
+            <option>Morning Safari</option>
+            <option>Full Day Safari</option>
+            <option>Evening Safari</option>
+          </select>
+        </label>
+        <label>Date
+          <input type="date" id="date" name="date" required>
+        </label>
+        <label>Number of Guests
+          <input type="number" id="guests" name="guests" min="1" max="20" value="2" required>
+        </label>
+        <label>Message (optional)
+          <textarea id="message" name="message" rows="3" placeholder="Any special requests?"></textarea>
+        </label>
+        <p class="form-error" id="formError" role="alert"></p>
+        <button type="submit" class="btn btn-primary btn-block">Send Booking via WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Ceylon Elephant Safari · Udawalawe, Sri Lanka</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a href="https://wa.me/94723050906" class="whatsapp-float" id="whatsappFloat" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" width="30" height="30" fill="#fff" aria-hidden="true"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.8 6.4L3 29l6.8-1.8A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-4 1 1.1-3.9-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.4 1 2.9.8 3.4.7.5-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
