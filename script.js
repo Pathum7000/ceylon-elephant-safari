@@ -1,0 +1,3 @@
+const form=document.getElementById('bookingForm');
+document.querySelectorAll('[data-package]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('package').value=a.dataset.package}));
+form.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(form);const msg=`Hello Ceylon Elephant Safari! I would like to request a safari booking.\n\nName: ${d.get('name')}\nDate: ${d.get('date')}\nGuests: ${d.get('people')}\nPackage: ${d.get('package')}\nPickup location: ${d.get('pickup')||'Not provided'}\nPreferred session: ${d.get('time')}\nAdditional requests: ${d.get('notes')||'None'}\n\nPlease confirm availability and booking details. Thank you!`;window.open('https://wa.me/94723050906?text='+encodeURIComponent(msg),'_blank')});
